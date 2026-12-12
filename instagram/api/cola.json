@@ -1,0 +1,1467 @@
+[
+ {
+  "id": "2026-12-12_1030",
+  "cuando": "2026-12-12T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S01 Sábado afuera",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-12_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-13_1030",
+  "cuando": "2026-12-13T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S02 Domingo de ruta",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-13_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-13_1300",
+  "cuando": "2026-12-13T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S03 Envío gratis",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-13_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-13_2030",
+  "cuando": "2026-12-13T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S04 Encuesta ¿a dónde te vas? (sticker en la app)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-13_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-14_1030",
+  "cuando": "2026-12-14T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S05 KUSI de cerca",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-14_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-14_2030",
+  "cuando": "2026-12-14T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S06 Lunes, versión sur",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-14_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-15_1030",
+  "cuando": "2026-12-15T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S07 Salir temprano",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-15_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-15_1300",
+  "cuando": "2026-12-15T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S09 WhatsApp",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-15_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-15_2030",
+  "cuando": "2026-12-15T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S08 Nuevo post KUSI-mar",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-15_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-16_1030",
+  "cuando": "2026-12-16T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S10 WAYRA de cerca",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-16_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-16_2030",
+  "cuando": "2026-12-16T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S11 Encuesta KUSI o WAYRA (sticker en la app)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-16_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-17_1030",
+  "cuando": "2026-12-17T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S12 Jueves de agua salada",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-17_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-17_1300",
+  "cuando": "2026-12-17T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S13 Caja, estuche y paño",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-17_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-17_2030",
+  "cuando": "2026-12-17T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S14 Nuevo post WAYRA-plegado",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-17_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-18_1030",
+  "cuando": "2026-12-18T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S15 ATAQ de cerca",
+  "condiciones": [
+   "ATAQ>=2"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-18_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-18_1300",
+  "cuando": "2026-12-18T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S16 Cambios hasta 30 días",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-18_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-18_2030",
+  "cuando": "2026-12-18T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "VB01 9:16 Afuera dura más (aprobada)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-18_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-19_1030",
+  "cuando": "2026-12-19T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S17 Toalla, sal y sol",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-19_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-19_1300",
+  "cuando": "2026-12-19T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S18 KALLPA gris humo",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-19_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-19_2030",
+  "cuando": "2026-12-19T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S19 Nuevo post hora dorada",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-19_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-20_1030",
+  "cuando": "2026-12-20T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S20 Domingo lento",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-20_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-20_1300",
+  "cuando": "2026-12-20T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S21 3 cuotas sin interés",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-20_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-20_2030",
+  "cuando": "2026-12-20T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "W1-S22 Nuevo post una ola más",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-20_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-21_1030",
+  "cuando": "2026-12-21T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Arena en los pies.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-21_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-21_1230",
+  "cuando": "2026-12-21T12:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "D25 N09-a Cómo pagar",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-21_1230_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-22_1030",
+  "cuando": "2026-12-22T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Aire de altura.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-22_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-22_1300",
+  "cuando": "2026-12-22T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "3 cuotas sin interés.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-22_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-22_2030",
+  "cuando": "2026-12-22T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (N06)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-22_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-23_1030",
+  "cuando": "2026-12-23T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Ventanilla baja.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-23_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-23_1230",
+  "cuando": "2026-12-23T12:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "D27 N09-c Encuesta ¿dónde pasás? (app)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-23_1230_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-24_1000",
+  "cuando": "2026-12-24T10:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "D28 N09-e Navidad",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-24_1000_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-24_1300",
+  "cuando": "2026-12-24T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Envío gratis desde $130.000.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-24_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-25_1030",
+  "cuando": "2026-12-25T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Navidad afuera.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-25_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-25_1300",
+  "cuando": "2026-12-25T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "KALLPA gris humo.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-25_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-25_2030",
+  "cuando": "2026-12-25T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (VB03)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-25_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-26_1030",
+  "cuando": "2026-12-26T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Paso a paso.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-26_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-26_1300",
+  "cuando": "2026-12-26T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Cambios hasta 30 días.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-26_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-26_2030",
+  "cuando": "2026-12-26T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Encuesta ¿Playa o montaña? (sticker en la app)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-26_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-27_1030",
+  "cuando": "2026-12-27T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Café al sol.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-27_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-27_1300",
+  "cuando": "2026-12-27T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "WAYRA, de cerca.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-27_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-27_2030",
+  "cuando": "2026-12-27T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (LS02)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-27_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-28_1030",
+  "cuando": "2026-12-28T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Vacaciones en serio.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-28_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-28_1230",
+  "cuando": "2026-12-28T12:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "D32 N01 Dúo de Fiestas",
+  "condiciones": [
+   "DUO_FIESTAS"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-28_1230_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-29_1030",
+  "cuando": "2026-12-29T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Silencio y viento.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-29_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-29_1300",
+  "cuando": "2026-12-29T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "KUSI, de cerca.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-29_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-29_1930",
+  "cuando": "2026-12-29T19:30:00-03:00",
+  "tipo": "IMAGE",
+  "pieza": "D33 N11-A Dúo de Fiestas",
+  "condiciones": [
+   "DUO_FIESTAS"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-29_1930_0.jpg"
+  ],
+  "caption": "Mesa para dos: uno para vos, otro para regalar.\nDúo de Fiestas, hasta el 6/1: 5 % de descuento llevando 2 o más anteojos AMARU.\nCada uno llega en su caja AMARU, con estuche y paño.\n3 cuotas sin interés o 10 % de descuento por transferencia. Envío gratis desde $130.000.\nLink en la bio.\n\n#AMARU #DuoDeFiestas #regalos"
+ },
+ {
+  "id": "2026-12-29_2030",
+  "cuando": "2026-12-29T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (N11DF)",
+  "condiciones": [
+   "DUO_FIESTAS"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-29_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-30_1030",
+  "cuando": "2026-12-30T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Sin apuro.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-30_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-30_1230",
+  "cuando": "2026-12-30T12:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "LS03 Atardecer de frente",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-30_1230_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-30_1930",
+  "cuando": "2026-12-30T19:30:00-03:00",
+  "tipo": "REELS",
+  "pieza": "R04 Último atardecer del año",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-30_1930_0.mp4"
+  ],
+  "caption": "El último atardecer del año, afuera.\nGracias por este 2026. Nos vemos en 2027.\n\n#VeranoAfuera #AMARU"
+ },
+ {
+  "id": "2026-12-31_1030",
+  "cuando": "2026-12-31T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Último día del año.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-31_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-31_1300",
+  "cuando": "2026-12-31T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "ATAQ, de cerca.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-31_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-31_1930",
+  "cuando": "2026-12-31T19:30:00-03:00",
+  "tipo": "IMAGE",
+  "pieza": "D35 N10 Cierre 2026",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-31_1930_0.jpg"
+  ],
+  "caption": "Lo que viene es afuera.\nGracias por mirar con nosotros este año.\nLo que sigue tiene rutas, lagos, playas y senderos.\n¿A dónde vas este verano? Contanos en los comentarios.\nEn 2027, más verano afuera.\n\n#AMARU #verano #afuera"
+ },
+ {
+  "id": "2026-12-31_2100",
+  "cuando": "2026-12-31T21:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "D36 N09-e 2027",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-31_2100_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-01_1030",
+  "cuando": "2027-01-01T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Primer día del año, afuera.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-01_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-01_1300",
+  "cuando": "2027-01-01T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "¿Dudas? Escribinos.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-01_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-01_2030",
+  "cuando": "2027-01-01T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (VB06)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-01_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-02_1030",
+  "cuando": "2027-01-02T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Vuelta en bici.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-02_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-02_1300",
+  "cuando": "2027-01-02T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "NAYRA, de cerca.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-02_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-02_2030",
+  "cuando": "2027-01-02T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (VB02)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-02_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-03_1030",
+  "cuando": "2027-01-03T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Un rato más.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-03_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-03_1300",
+  "cuando": "2027-01-03T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Caja, estuche y paño.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-03_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-03_2030",
+  "cuando": "2027-01-03T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (LS04)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-03_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-04_1030",
+  "cuando": "2027-01-04T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "El lago estaba así.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-04_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-04_1300",
+  "cuando": "2027-01-04T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "KALLPA negro.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-04_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-05_1030",
+  "cuando": "2027-01-05T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Una parada más.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-05_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-05_1230",
+  "cuando": "2027-01-05T12:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "LS05 Correr hacia arriba",
+  "condiciones": [
+   "ATAQ>=2"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-05_1230_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-05_2030",
+  "cuando": "2027-01-05T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (VB04)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-05_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-06_1030",
+  "cuando": "2027-01-06T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Mirar el mar antes de entrar.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-06_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-06_1300",
+  "cuando": "2027-01-06T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "KALLPA gris humo.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-06_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-07_1030",
+  "cuando": "2027-01-07T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Subir sin mirar la hora.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-07_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-07_1230",
+  "cuando": "2027-01-07T12:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "V02 VA02 KALLPA-sur 9:16",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-07_1230_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-07_2030",
+  "cuando": "2027-01-07T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (VA02)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-07_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-08_1030",
+  "cuando": "2027-01-08T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Sombra y luz.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-08_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-08_1300",
+  "cuando": "2027-01-08T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "WAYRA, de cerca.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-08_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-09_1030",
+  "cuando": "2027-01-09T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "La sombrilla puede esperar.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-09_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-09_1230",
+  "cuando": "2027-01-09T12:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "V04 VA01 WAYRA-ruta 9:16",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-09_1230_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-09_2030",
+  "cuando": "2027-01-09T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (VA01)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-09_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-10_1030",
+  "cuando": "2027-01-10T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Arriba se ve distinto.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-10_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-10_1300",
+  "cuando": "2027-01-10T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "KUSI, de cerca.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-10_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-10_2030",
+  "cuando": "2027-01-10T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (LS06)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-10_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-11_1030",
+  "cuando": "2027-01-11T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Donde termine el asfalto.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-11_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-11_1300",
+  "cuando": "2027-01-11T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Dúo de Verano (N01 aprobada, se reutiliza)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-11_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-11_2030",
+  "cuando": "2027-01-11T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (VB07)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-11_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-12_1030",
+  "cuando": "2027-01-12T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Remar, esperar, volver.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-12_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-12_1300",
+  "cuando": "2027-01-12T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "ATAQ, de cerca.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-12_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-12_2030",
+  "cuando": "2027-01-12T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (VA03)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-12_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-13_1030",
+  "cuando": "2027-01-13T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Un poco más y llegamos.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-13_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-13_1300",
+  "cuando": "2027-01-13T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "2 y 3 cuotas sin interés.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-13_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-14_1030",
+  "cuando": "2027-01-14T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "La ciudad también es afuera.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-14_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-14_1300",
+  "cuando": "2027-01-14T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "NAYRA, de cerca.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-14_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-14_2030",
+  "cuando": "2027-01-14T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (VA07)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-14_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-15_1030",
+  "cuando": "2027-01-15T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Orilla.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-15_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-15_1300",
+  "cuando": "2027-01-15T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Envío gratis desde $130.000.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-15_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-16_1030",
+  "cuando": "2027-01-16T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Frío en la sombra, sol en la cara.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-16_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-16_1300",
+  "cuando": "2027-01-16T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "KALLPA negro.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-16_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-16_2030",
+  "cuando": "2027-01-16T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (VA04)",
+  "condiciones": [
+   "ATAQ>=2"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-16_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-17_1030",
+  "cuando": "2027-01-17T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Salir con la primera luz.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-17_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-17_1230",
+  "cuando": "2027-01-17T12:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "LS07 Con otros 9:16",
+  "condiciones": [
+   "DUO_VERANO"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-17_1230_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-17_2030",
+  "cuando": "2027-01-17T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (LS07)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-17_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-18_1030",
+  "cuando": "2027-01-18T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Mar abierto.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-18_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-18_1300",
+  "cuando": "2027-01-18T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "KALLPA gris humo.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-18_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-19_1030",
+  "cuando": "2027-01-19T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "El sendero sigue.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-19_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-19_1300",
+  "cuando": "2027-01-19T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Cambios hasta 30 días.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-19_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-19_2030",
+  "cuando": "2027-01-19T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (VA05)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-19_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-20_1030",
+  "cuando": "2027-01-20T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Hora dorada.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-20_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-20_1230",
+  "cuando": "2027-01-20T12:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "LS10 ¿Mar o montaña? (app)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-20_1230_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-21_1030",
+  "cuando": "2027-01-21T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Mar de fondo.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-21_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-21_1300",
+  "cuando": "2027-01-21T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "¿Dudas? Escribinos.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-21_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-21_2030",
+  "cuando": "2027-01-21T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (VA06)",
+  "condiciones": [
+   "ATAQ>=2"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-21_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-22_1030",
+  "cuando": "2027-01-22T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Acampar con vista.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-22_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-22_1300",
+  "cuando": "2027-01-22T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "WAYRA, de cerca.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-22_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-23_1030",
+  "cuando": "2027-01-23T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Mapa en papel.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-23_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-23_1300",
+  "cuando": "2027-01-23T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Caja, estuche y paño.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-23_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-23_2030",
+  "cuando": "2027-01-23T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (V2-1)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-23_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-24_1030",
+  "cuando": "2027-01-24T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Otra sesión.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-24_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-24_1300",
+  "cuando": "2027-01-24T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "KUSI, de cerca.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-24_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-24_2030",
+  "cuando": "2027-01-24T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (LS08)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-24_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-25_1030",
+  "cuando": "2027-01-25T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Cumbre a la vista.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-25_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-25_1300",
+  "cuando": "2027-01-25T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Dúo de Verano (N01 aprobada, se reutiliza)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-25_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-25_2030",
+  "cuando": "2027-01-25T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (VB01)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-25_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-26_1030",
+  "cuando": "2027-01-26T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Terraza y anteojos.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-26_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-26_1300",
+  "cuando": "2027-01-26T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "ATAQ, de cerca.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-26_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-26_1930",
+  "cuando": "2027-01-26T19:30:00-03:00",
+  "tipo": "IMAGE",
+  "pieza": "V14 SS-C1 KUSI-mar",
+  "condiciones": [
+   "KUSI>=2"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-26_1930_0.jpg"
+  ],
+  "caption": "¿Mar o patilla? Mirá de cerca.\nKUSI: marco azul translúcido y patillas texturizadas.\nLentes polarizados con protección UV400, para llevar puesta la sensación de estar afuera, en movimiento.\nSe llama como la alegría. Y en la ciudad también se luce.\nLink en la bio.\n\n#AMARU #KUSI #playa #verano #polarizados"
+ },
+ {
+  "id": "2027-01-26_2030",
+  "cuando": "2027-01-26T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (SS-C1)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-26_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-27_1030",
+  "cuando": "2027-01-27T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Volvemos cuando se pone.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-27_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-27_1300",
+  "cuando": "2027-01-27T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "3 cuotas sin interés.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-27_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-27_1930",
+  "cuando": "2027-01-27T19:30:00-03:00",
+  "tipo": "REELS",
+  "pieza": "R08 Surf, de punta a punta",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-27_1930_0.mp4"
+  ],
+  "caption": "Surf, de punta a punta. Y después, la orilla.\n\n#VeranoAfuera #AMARU #surf"
+ },
+ {
+  "id": "2027-01-28_1030",
+  "cuando": "2027-01-28T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Ni señal ni apuro.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-28_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-28_1300",
+  "cuando": "2027-01-28T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "NAYRA, de cerca.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-28_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-28_1930",
+  "cuando": "2027-01-28T19:30:00-03:00",
+  "tipo": "IMAGE",
+  "pieza": "V15 N11-A Dúo de Verano",
+  "condiciones": [
+   "DUO_VERANO"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-28_1930_0.jpg"
+  ],
+  "caption": "De a dos, el verano rinde más.\nDúo de Verano, hasta el 28/2: 5 % de descuento llevando 2 o más anteojos AMARU.\nUno para vos, otro para compartir.\nEnvío gratis desde $130.000 hasta el 28/2. Link en la bio.\n\n#VeranoAfuera #AMARU #DuoDeVerano"
+ },
+ {
+  "id": "2027-01-28_2030",
+  "cuando": "2027-01-28T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (N11-A)",
+  "condiciones": [
+   "DUO_VERANO"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-28_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-29_1030",
+  "cuando": "2027-01-29T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Ruta y mate.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-29_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-29_1300",
+  "cuando": "2027-01-29T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Envío gratis desde $130.000.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-29_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-29_1930",
+  "cuando": "2027-01-29T19:30:00-03:00",
+  "tipo": "CAROUSEL",
+  "pieza": "C2 Así fue enero (carrusel)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-29_1930_0.jpg",
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-29_1930_1.jpg",
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-29_1930_2.jpg",
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-29_1930_3.jpg",
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-29_1930_4.jpg"
+  ],
+  "caption": "Así fue enero: ruta, carpa con vista y mar todas las tardes.\nFebrero sigue afuera. Envío gratis desde $130.000 hasta el 28/2.\n\n#VeranoAfuera #AMARU"
+ },
+ {
+  "id": "2027-01-29_2030",
+  "cuando": "2027-01-29T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (resumen)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-29_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-30_1030",
+  "cuando": "2027-01-30T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Tabla bajo el brazo.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-30_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-30_1300",
+  "cuando": "2027-01-30T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "KALLPA negro.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-30_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-30_1930",
+  "cuando": "2027-01-30T19:30:00-03:00",
+  "tipo": "IMAGE",
+  "pieza": "LS09 Ir más lejos",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-30_1930_0.jpg"
+  ],
+  "caption": "Ir más lejos.\nMochila, mapa y tus AMARU en su estuche: cada par viene con caja, estuche y paño.\nTienda online: link en la bio.\n\n#VeranoAfuera #AMARU #viajes"
+ },
+ {
+  "id": "2027-01-30_2030",
+  "cuando": "2027-01-30T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (LS09)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-30_2030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-31_1030",
+  "cuando": "2027-01-31T10:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Bajar con el sol de frente.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-31_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-31_1300",
+  "cuando": "2027-01-31T13:00:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Cambios hasta 30 días.",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-31_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-31_1930",
+  "cuando": "2027-01-31T19:30:00-03:00",
+  "tipo": "REELS",
+  "pieza": "R09 Enero afuera",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-31_1930_0.mp4"
+  ],
+  "caption": "Enero afuera. Febrero, más.\nEnvío gratis desde $130.000 hasta el 28/2. Link en la bio.\n\n#VeranoAfuera #AMARU"
+ }
+]
