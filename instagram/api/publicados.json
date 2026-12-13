@@ -2,5 +2,12 @@
  "2026-12-12_1030": {
   "resultado": "vencida",
   "nota": "pasaron más de 6 h de su horario"
+ },
+ "2026-12-13_1030": {
+  "resultado": "publicada",
+  "ids": [
+   "18134645449828460"
+  ],
+  "hora": "2026-12-13T11:27-03:00"
  }
 }
