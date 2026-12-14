@@ -12,9 +12,11 @@ def get(u):
         with urllib.request.urlopen(f'{API}/{IG_ID}?{q}', timeout=30) as r:
             return json.load(r)['business_discovery']
     except urllib.error.HTTPError as e:
-        try: m = json.load(e)['error'].get('error_user_msg') or json.load(e)['error']['message']
+        try:
+            er = json.load(e)['error']
+            m = f"{er.get('code')}/{er.get('error_subcode')}: {er.get('message')}"
         except Exception: m = str(e.code)
-        return {'error': m[:120]}
+        return {'error': m[:200]}
 out = []
 for u in [l.strip() for l in open(sys.argv[1]) if l.strip() and not l.startswith('#')]:
     d = get(u)

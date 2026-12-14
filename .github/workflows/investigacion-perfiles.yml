@@ -14,4 +14,4 @@ jobs:
       - name: Leer perfiles
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-        run: python3 investigacion/perfiles.py investigacion/cuentas.txt
+        run: for f in investigacion/cuentas*.txt; do python3 investigacion/perfiles.py "$f"; done
