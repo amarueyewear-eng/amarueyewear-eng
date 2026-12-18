@@ -182,6 +182,19 @@
   ]
  },
  {
+  "id": "2026-12-19_1200",
+  "cuando": "2026-12-19T12:00:00-03:00",
+  "tipo": "IMAGE",
+  "pieza": "ORIGEN 01 Portada: cierre de ORIGEN",
+  "condiciones": [
+   "TOTAL==18"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-19_1200_0.jpg"
+  ],
+  "caption": "Se cierra ORIGEN, nuestra primera colección. Quedan 18 anteojos y los despedimos con precios de cierre, del 19/12 al 6/1.\nKUSI, WAYRA y NAYRA $72.800 · KALLPA $83.300 · RAYMI $88.200 · ATAQ $66.300.\nTodos polarizados UV400, con caja, estuche y paño. Hasta 3 cuotas sin interés y envíos a todo el país.\n¿Cuál es el tuyo? Escribinos por mensaje directo.\nFoto del paisaje: lago en Esquel, Chubut (Ema Reynares, Pexels)."
+ },
+ {
   "id": "2026-12-19_1300",
   "cuando": "2026-12-19T13:00:00-03:00",
   "tipo": "STORIES",
@@ -252,6 +265,43 @@
   ]
  },
  {
+  "id": "2026-12-21_1730",
+  "cuando": "2026-12-21T17:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "ORIGEN 03 Lista de cierre",
+  "condiciones": [
+   "RAYMI>=1",
+   "KALLPA_NEGRO>=1",
+   "KALLPA_GRIS>=1",
+   "KUSI>=1",
+   "WAYRA>=1",
+   "NAYRA>=1",
+   "ATAQ>=1"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-21_1730_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-21_1930",
+  "cuando": "2026-12-21T19:30:00-03:00",
+  "tipo": "CAROUSEL",
+  "pieza": "ORIGEN 04 Fuerza, viento, alegría",
+  "condiciones": [
+   "KALLPA_GRIS>=1",
+   "WAYRA>=1",
+   "KUSI>=1"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-21_1930_0.jpg",
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-21_1930_1.jpg",
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-21_1930_2.jpg",
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-21_1930_3.jpg",
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-21_1930_4.jpg"
+  ],
+  "caption": "KALLPA es fuerza. WAYRA es viento. KUSI es alegría. Tres palabras en quechua que le dieron nombre a tres modelos de ORIGEN, nuestra primera colección.\nEn cierre hasta el 6/1: KALLPA $83.300, WAYRA y KUSI $72.800. Polarizados UV400, con caja, estuche y paño.\nDeslizá y elegí el tuyo. Consultas por mensaje directo."
+ },
+ {
   "id": "2026-12-22_1030",
   "cuando": "2026-12-22T10:30:00-03:00",
   "tipo": "STORIES",
@@ -272,6 +322,18 @@
   ]
  },
  {
+  "id": "2026-12-22_1730",
+  "cuando": "2026-12-22T17:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "ORIGEN 05 ¿Es para regalar?",
+  "condiciones": [
+   "KUSI>=1"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-22_1730_0.jpg"
+  ]
+ },
+ {
   "id": "2026-12-22_2030",
   "cuando": "2026-12-22T20:30:00-03:00",
   "tipo": "STORIES",
@@ -289,6 +351,18 @@
   "condiciones": [],
   "archivos": [
    "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-23_1030_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-23_1730",
+  "cuando": "2026-12-23T17:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "ORIGEN 06 Quedan 3 KUSI",
+  "condiciones": [
+   "KUSI==3"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-23_1730_0.jpg"
   ]
  },
  {
@@ -406,6 +480,20 @@
   ]
  },
  {
+  "id": "2026-12-28_1230",
+  "cuando": "2026-12-28T12:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "ORIGEN 10 Tres modelos, un precio",
+  "condiciones": [
+   "KUSI>=1",
+   "WAYRA>=1",
+   "NAYRA>=1"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-28_1230_0.jpg"
+  ]
+ },
+ {
   "id": "2026-12-29_1030",
   "cuando": "2026-12-29T10:30:00-03:00",
   "tipo": "STORIES",
@@ -426,6 +514,32 @@
   "archivos": [
    "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-29_1300_0.jpg"
   ]
+ },
+ {
+  "id": "2026-12-29_1730",
+  "cuando": "2026-12-29T17:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "ORIGEN 12 Quedan 2 ATAQ",
+  "condiciones": [
+   "ATAQ==2"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-29_1730_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-29_1930",
+  "cuando": "2026-12-29T19:30:00-03:00",
+  "tipo": "IMAGE",
+  "pieza": "ORIGEN 13 Quedan 18",
+  "condiciones": [
+   "TOTAL==18",
+   "KALLPA_GRIS>=1"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-29_1930_0.jpg"
+  ],
+  "caption": "Quedan 18 anteojos de ORIGEN. Cuando se terminen, se cierra el capítulo.\nPrecios de cierre hasta el 6/1, polarizados UV400 y envíos a todo el país. Escribinos por mensaje directo."
  },
  {
   "id": "2026-12-30_1030",
@@ -478,6 +592,18 @@
   ],
   "archivos": [
    "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-31_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-31_1730",
+  "cuando": "2026-12-31T17:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "ORIGEN 14 Última RAYMI",
+  "condiciones": [
+   "RAYMI==1"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-31_1730_0.jpg"
   ]
  },
  {
@@ -551,6 +677,24 @@
   ],
   "archivos": [
    "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-02_1300_0.jpg"
+  ]
+ },
+ {
+  "id": "2027-01-02_1730",
+  "cuando": "2027-01-02T17:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "ORIGEN 15 Lo que queda de ORIGEN",
+  "condiciones": [
+   "RAYMI==1",
+   "KALLPA_NEGRO==2",
+   "KALLPA_GRIS==4",
+   "KUSI==3",
+   "WAYRA==4",
+   "NAYRA==2",
+   "ATAQ==2"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2027-01-02_1730_0.jpg"
   ]
  },
  {
