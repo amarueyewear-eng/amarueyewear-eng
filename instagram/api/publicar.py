@@ -27,6 +27,8 @@ TIENDA = {  # páginas públicas de producto (solo lectura) para las condiciones
     'KUSI': ('https://www.amarueyewear.com/productos/anteojos-amaru-kusi/', 320836643),
     'NAYRA': ('https://www.amarueyewear.com/productos/anteojos-amaru-nayra/', 320837287),
     'KALLPA_NEGRO': ('https://www.amarueyewear.com/productos/anteojos-amaru-kallpa/', 320836022),
+    'KALLPA_GRIS': ('https://www.amarueyewear.com/productos/anteojos-amaru-kallpa1/', 320836432),
+    'WAYRA': ('https://www.amarueyewear.com/productos/anteojos-amaru-wayra/', 320836952),
 }
 TOKEN = os.environ.get('IG_TOKEN', '').strip()
 
