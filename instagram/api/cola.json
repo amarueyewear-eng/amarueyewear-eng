@@ -292,16 +292,6 @@
   ]
  },
  {
-  "id": "2026-12-23_1230",
-  "cuando": "2026-12-23T12:30:00-03:00",
-  "tipo": "STORIES",
-  "pieza": "D27 N09-c Encuesta ¿dónde pasás? (app)",
-  "condiciones": [],
-  "archivos": [
-   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-23_1230_0.jpg"
-  ]
- },
- {
   "id": "2026-12-24_1000",
   "cuando": "2026-12-24T10:00:00-03:00",
   "tipo": "STORIES",
@@ -369,16 +359,6 @@
   "condiciones": [],
   "archivos": [
    "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-26_1300_0.jpg"
-  ]
- },
- {
-  "id": "2026-12-26_2030",
-  "cuando": "2026-12-26T20:30:00-03:00",
-  "tipo": "STORIES",
-  "pieza": "Encuesta ¿Playa o montaña? (sticker en la app)",
-  "condiciones": [],
-  "archivos": [
-   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-26_2030_0.jpg"
   ]
  },
  {
