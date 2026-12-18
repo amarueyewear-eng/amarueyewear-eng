@@ -23,6 +23,7 @@ ESTADO = os.path.join(AQUI, 'publicados.json')
 ART = dt.timezone(dt.timedelta(hours=-3))
 MAX_ATRASO = dt.timedelta(hours=6)
 TIENDA = {  # páginas públicas de producto (solo lectura) para las condiciones de stock
+    'RAYMI': ('https://www.amarueyewear.com/productos/anteojos-amaru-raymi/', 313311628),
     'ATAQ': ('https://www.amarueyewear.com/productos/anteojos-amaru-ataq/', 320837674),
     'KUSI': ('https://www.amarueyewear.com/productos/anteojos-amaru-kusi/', 320836643),
     'NAYRA': ('https://www.amarueyewear.com/productos/anteojos-amaru-nayra/', 320837287),
@@ -96,12 +97,19 @@ def condiciones_ok(item, ahora):
             return False, 'Dúo de Fiestas vencido'
         if c == 'DUO_VERANO' and not dt.datetime(2027, 1, 7, tzinfo=ART) <= ahora <= dt.datetime(2027, 2, 28, 23, 59, tzinfo=ART):
             return False, 'Dúo de Verano fuera de fecha'
-        m = re.fullmatch(r'([A-Z_]+)>=(\d+)', c)
+        # <MODELO>>=N: hay al menos N. <MODELO>==N: la pieza muestra ese número exacto.
+        # TOTAL suma los 7 modelos de TIENDA.
+        m = re.fullmatch(r'([A-Z_]+)(>=|==)(\d+)', c)
         if m:
-            s = stock(m.group(1))
+            if m.group(1) == 'TOTAL':
+                partes = [stock(k) for k in TIENDA]
+                s = None if None in partes else sum(partes)
+            else:
+                s = stock(m.group(1))
             if s is None:
                 return False, f'stock de {m.group(1)} sin dato'
-            if s < int(m.group(2)):
+            n = int(m.group(3))
+            if (m.group(2) == '>=' and s < n) or (m.group(2) == '==' and s != n):
                 return False, f'stock de {m.group(1)} = {s}'
     return True, ''
 
