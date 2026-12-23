@@ -386,6 +386,16 @@
   ]
  },
  {
+  "id": "2026-12-24_1730",
+  "cuando": "2026-12-24T17:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "ORIGEN 07 Qué viene en la caja (video real)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-24_1730_0.mp4"
+  ]
+ },
+ {
   "id": "2026-12-25_1030",
   "cuando": "2026-12-25T10:30:00-03:00",
   "tipo": "STORIES",
@@ -436,6 +446,25 @@
   "archivos": [
    "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-26_1300_0.jpg"
   ]
+ },
+ {
+  "id": "2026-12-26_1930",
+  "cuando": "2026-12-26T19:30:00-03:00",
+  "tipo": "REELS",
+  "pieza": "ORIGEN 08 Los 7 de ORIGEN",
+  "condiciones": [
+   "RAYMI>=1",
+   "KALLPA_NEGRO>=1",
+   "KALLPA_GRIS>=1",
+   "KUSI>=1",
+   "WAYRA>=1",
+   "NAYRA>=1",
+   "ATAQ>=1"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-26_1930_0.mp4"
+  ],
+  "caption": "Los 7 de ORIGEN, nuestra primera colección. Pocas unidades y precios de cierre hasta el 6/1:\nKUSI, WAYRA y NAYRA $72.800 · KALLPA $83.300 · RAYMI $88.200 · ATAQ $66.300.\nHasta 3 cuotas sin interés, 10 % de descuento por transferencia y envío gratis desde $130.000 a todo el país.\n¿Cuál te llevás? Escribinos por mensaje directo."
  },
  {
   "id": "2026-12-27_1030",
@@ -492,6 +521,21 @@
   "archivos": [
    "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-28_1230_0.jpg"
   ]
+ },
+ {
+  "id": "2026-12-28_1930",
+  "cuando": "2026-12-28T19:30:00-03:00",
+  "tipo": "CAROUSEL",
+  "pieza": "ORIGEN 11 Antes de comprar (carrusel)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-28_1930_0.jpg",
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-28_1930_1.jpg",
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-28_1930_2.jpg",
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-28_1930_3.jpg",
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-28_1930_4.jpg"
+  ],
+  "caption": "Antes de comprar, lo que más nos preguntan:\n· Envíos a todo el país, gratis desde $130.000.\n· Hasta 3 cuotas sin interés y 10 % de descuento por transferencia.\n· 30 días para cambios, 10 días para arrepentirte y garantía legal de 6 meses.\n· Qué viene en la caja.\n¿Otra duda? Escribinos por mensaje directo."
  },
  {
   "id": "2026-12-29_1030",
@@ -559,6 +603,20 @@
   "condiciones": [],
   "archivos": [
    "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2026-12-30_1230_0.jpg"
+  ]
+ },
+ {
+  "id": "2026-12-30_1730",
+  "cuando": "2026-12-30T17:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "ORIGEN 11 Antes de comprar (5 historias)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-30_1730_0.jpg",
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-30_1730_1.jpg",
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-30_1730_2.jpg",
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-30_1730_3.jpg",
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-30_1730_4.jpg"
   ]
  },
  {
