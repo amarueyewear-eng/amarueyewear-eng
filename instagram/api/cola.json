@@ -818,6 +818,20 @@
   ]
  },
  {
+  "id": "2027-01-04_1730",
+  "cuando": "2027-01-04T17:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "ORIGEN 16 Tres modelos para la ruta (historia)",
+  "condiciones": [
+   "KUSI>=1",
+   "WAYRA>=1",
+   "NAYRA>=1"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2027-01-04_1730_0.jpg"
+  ]
+ },
+ {
   "id": "2027-01-05_1030",
   "cuando": "2027-01-05T10:30:00-03:00",
   "tipo": "STORIES",
