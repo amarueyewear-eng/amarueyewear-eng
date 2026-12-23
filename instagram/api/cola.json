@@ -354,18 +354,6 @@
   ]
  },
  {
-  "id": "2026-12-23_1730",
-  "cuando": "2026-12-23T17:30:00-03:00",
-  "tipo": "STORIES",
-  "pieza": "ORIGEN 06 Quedan 3 KUSI",
-  "condiciones": [
-   "KUSI==3"
-  ],
-  "archivos": [
-   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-23_1730_0.jpg"
-  ]
- },
- {
   "id": "2026-12-24_1000",
   "cuando": "2026-12-24T10:00:00-03:00",
   "tipo": "STORIES",

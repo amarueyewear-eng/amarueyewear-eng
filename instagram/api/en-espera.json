@@ -123,5 +123,18 @@
    "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2027-01-04_1730_0.jpg"
   ],
   "motivo": "En espera desde el 23/12: muestra precios anteriores (KUSI/WAYRA/NAYRA $72.800, ATAQ $66.300). Lucio eligió el escenario Mixto (KUSI/WAYRA/NAYRA $59.900, ATAQ $52.900). Volver con la versión regenerada cuando la tienda tenga los precios nuevos."
+ },
+ {
+  "id": "2026-12-23_1730",
+  "cuando": "2026-12-23T17:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "ORIGEN 06 Quedan 3 KUSI",
+  "condiciones": [
+   "KUSI==3"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-23_1730_0.jpg"
+  ],
+  "motivo": "En espera desde el 23/12: muestra KUSI $72.800 y la tienda ya tiene $59.900. Volver regenerada."
  }
 ]
