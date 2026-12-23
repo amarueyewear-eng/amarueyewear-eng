@@ -938,16 +938,6 @@
   ]
  },
  {
-  "id": "2027-01-11_1300",
-  "cuando": "2027-01-11T13:00:00-03:00",
-  "tipo": "STORIES",
-  "pieza": "Dúo de Verano (N01 aprobada, se reutiliza)",
-  "condiciones": [],
-  "archivos": [
-   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-11_1300_0.jpg"
-  ]
- },
- {
   "id": "2027-01-11_2030",
   "cuando": "2027-01-11T20:30:00-03:00",
   "tipo": "STORIES",
@@ -1103,18 +1093,6 @@
   "condiciones": [],
   "archivos": [
    "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-17_1030_0.jpg"
-  ]
- },
- {
-  "id": "2027-01-17_1230",
-  "cuando": "2027-01-17T12:30:00-03:00",
-  "tipo": "STORIES",
-  "pieza": "LS07 Con otros 9:16",
-  "condiciones": [
-   "DUO_VERANO"
-  ],
-  "archivos": [
-   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-17_1230_0.jpg"
   ]
  },
  {
@@ -1326,16 +1304,6 @@
   ]
  },
  {
-  "id": "2027-01-25_1300",
-  "cuando": "2027-01-25T13:00:00-03:00",
-  "tipo": "STORIES",
-  "pieza": "Dúo de Verano (N01 aprobada, se reutiliza)",
-  "condiciones": [],
-  "archivos": [
-   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-25_1300_0.jpg"
-  ]
- },
- {
   "id": "2027-01-25_2030",
   "cuando": "2027-01-25T20:30:00-03:00",
   "tipo": "STORIES",
@@ -1441,31 +1409,6 @@
   ],
   "archivos": [
    "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-28_1300_0.jpg"
-  ]
- },
- {
-  "id": "2027-01-28_1930",
-  "cuando": "2027-01-28T19:30:00-03:00",
-  "tipo": "IMAGE",
-  "pieza": "V15 N11-A Dúo de Verano",
-  "condiciones": [
-   "DUO_VERANO"
-  ],
-  "archivos": [
-   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-28_1930_0.jpg"
-  ],
-  "caption": "De a dos, el verano rinde más.\nDúo de Verano, hasta el 28/2: 5 % de descuento llevando 2 o más anteojos AMARU.\nUno para vos, otro para compartir.\nEnvío gratis desde $130.000 hasta el 28/2. Link en la bio.\n\n#VeranoAfuera #AMARU #DuoDeVerano"
- },
- {
-  "id": "2027-01-28_2030",
-  "cuando": "2027-01-28T20:30:00-03:00",
-  "tipo": "STORIES",
-  "pieza": "Nuevo en el feed (N11-A)",
-  "condiciones": [
-   "DUO_VERANO"
-  ],
-  "archivos": [
-   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-28_2030_0.jpg"
   ]
  },
  {
