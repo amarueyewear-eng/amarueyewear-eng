@@ -60,5 +60,68 @@
    "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-28_2030_0.jpg"
   ],
   "motivo": "En espera desde el 23/12: el Dúo de Verano (5 %) no está confirmado durante el cierre de ORIGEN. Volver a cola.json solo si Lucio lo confirma."
+ },
+ {
+  "id": "2026-12-26_1930",
+  "cuando": "2026-12-26T19:30:00-03:00",
+  "tipo": "REELS",
+  "pieza": "ORIGEN 08 Los 7 de ORIGEN",
+  "condiciones": [
+   "RAYMI>=1",
+   "KALLPA_NEGRO>=1",
+   "KALLPA_GRIS>=1",
+   "KUSI>=1",
+   "WAYRA>=1",
+   "NAYRA>=1",
+   "ATAQ>=1"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-26_1930_0.mp4"
+  ],
+  "caption": "Los 7 de ORIGEN, nuestra primera colección. Pocas unidades y precios de cierre hasta el 6/1:\nKUSI, WAYRA y NAYRA $72.800 · KALLPA $83.300 · RAYMI $88.200 · ATAQ $66.300.\nHasta 3 cuotas sin interés, 10 % de descuento por transferencia y envío gratis desde $130.000 a todo el país.\n¿Cuál te llevás? Escribinos por mensaje directo.",
+  "motivo": "En espera desde el 23/12: muestra precios anteriores (KUSI/WAYRA/NAYRA $72.800, ATAQ $66.300). Lucio eligió el escenario Mixto (KUSI/WAYRA/NAYRA $59.900, ATAQ $52.900). Volver con la versión regenerada cuando la tienda tenga los precios nuevos."
+ },
+ {
+  "id": "2026-12-28_1230",
+  "cuando": "2026-12-28T12:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "ORIGEN 10 Tres modelos, un precio",
+  "condiciones": [
+   "KUSI>=1",
+   "WAYRA>=1",
+   "NAYRA>=1"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-28_1230_0.jpg"
+  ],
+  "motivo": "En espera desde el 23/12: muestra precios anteriores (KUSI/WAYRA/NAYRA $72.800, ATAQ $66.300). Lucio eligió el escenario Mixto (KUSI/WAYRA/NAYRA $59.900, ATAQ $52.900). Volver con la versión regenerada cuando la tienda tenga los precios nuevos."
+ },
+ {
+  "id": "2026-12-29_1730",
+  "cuando": "2026-12-29T17:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "ORIGEN 12 Quedan 2 ATAQ",
+  "condiciones": [
+   "ATAQ==2"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-29_1730_0.jpg"
+  ],
+  "motivo": "En espera desde el 23/12: muestra precios anteriores (KUSI/WAYRA/NAYRA $72.800, ATAQ $66.300). Lucio eligió el escenario Mixto (KUSI/WAYRA/NAYRA $59.900, ATAQ $52.900). Volver con la versión regenerada cuando la tienda tenga los precios nuevos."
+ },
+ {
+  "id": "2027-01-04_1730",
+  "cuando": "2027-01-04T17:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "ORIGEN 16 Tres modelos para la ruta (historia)",
+  "condiciones": [
+   "KUSI>=1",
+   "WAYRA>=1",
+   "NAYRA>=1"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2027-01-04_1730_0.jpg"
+  ],
+  "motivo": "En espera desde el 23/12: muestra precios anteriores (KUSI/WAYRA/NAYRA $72.800, ATAQ $66.300). Lucio eligió el escenario Mixto (KUSI/WAYRA/NAYRA $59.900, ATAQ $52.900). Volver con la versión regenerada cuando la tienda tenga los precios nuevos."
  }
 ]
