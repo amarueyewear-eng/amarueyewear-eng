@@ -147,7 +147,7 @@ def publicar(item):
         c = api('POST', f'{IG_ID}/media', {'media_type': 'CAROUSEL', 'children': ','.join(hijos), 'caption': item['caption']})['id']
         esperar(c, False)
     elif tipo == 'REELS':
-        c = api('POST', f'{IG_ID}/media', {'media_type': 'REELS', 'video_url': archivos[0], 'caption': item['caption'], 'share_to_feed': 'true'})['id']
+        c = api('POST', f'{IG_ID}/media', {'media_type': 'REELS', 'video_url': archivos[0], 'caption': item['caption'], 'share_to_feed': 'true' if item.get('share_to_feed', True) else 'false'})['id']
         esperar(c, True)
     else:
         raise ErrorApi(f'tipo desconocido {tipo}')
