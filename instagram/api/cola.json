@@ -364,6 +364,36 @@
   ]
  },
  {
+  "id": "2026-12-24_1015",
+  "cuando": "2026-12-24T10:15:00-03:00",
+  "tipo": "REELS",
+  "pieza": "Reel campaña nacional 1 (A2-v)",
+  "condiciones": [
+   "ATAQ>=1"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_nac_reel1.mp4"
+  ],
+  "caption": "ORIGEN se termina. Últimas unidades de anteojos polarizados UV400 desde $52.900. 3 cuotas sin interés, 10 % de descuento por transferencia y envío gratis a todo el país por Correo Argentino Clásico llevando 2.",
+  "share_to_feed": false
+ },
+ {
+  "id": "2026-12-24_1115",
+  "cuando": "2026-12-24T11:15:00-03:00",
+  "tipo": "REELS",
+  "pieza": "Reel campaña nacional 5 (N3-v)",
+  "condiciones": [
+   "ATAQ>=1",
+   "KALLPA_GRIS>=1",
+   "KALLPA_NEGRO>=1"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_nac_reel5.mp4"
+  ],
+  "caption": "Todo lo que nos preguntan, en 12 segundos. Últimas unidades de ORIGEN desde $52.900: polarizados UV400, con caja, estuche y paño. 3 cuotas sin interés, 10 % de descuento por transferencia y envío gratis a todo el país por Correo Argentino Clásico llevando 2. 30 días para cambiarlo sin uso (el envío del cambio corre por tu cuenta).",
+  "share_to_feed": false
+ },
+ {
   "id": "2026-12-24_1300",
   "cuando": "2026-12-24T13:00:00-03:00",
   "tipo": "STORIES",
