@@ -605,15 +605,15 @@
   "id": "2026-12-29_1930",
   "cuando": "2026-12-29T19:30:00-03:00",
   "tipo": "IMAGE",
-  "pieza": "ORIGEN 13 Quedan 18",
+  "pieza": "ORIGEN 13 Quedan 16",
   "condiciones": [
-   "TOTAL==18",
+   "TOTAL==16",
    "KALLPA_GRIS>=1"
   ],
   "archivos": [
-   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2026-12-29_1930_0.jpg"
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_s16_2026-12-29_1930_0.jpg"
   ],
-  "caption": "Quedan 18 anteojos de ORIGEN. Cuando se terminen, se cierra el capítulo.\nPrecios de cierre hasta el 6/1, polarizados UV400 y envíos a todo el país. Escribinos por mensaje directo."
+  "caption": "Quedan 16 anteojos de ORIGEN. Cuando se terminen, se cierra el capítulo.\nPrecios de cierre hasta el 6/1, polarizados UV400 y envíos a todo el país. Escribinos por mensaje directo."
  },
  {
   "id": "2026-12-30_1030",
@@ -775,14 +775,14 @@
   "condiciones": [
    "RAYMI==1",
    "KALLPA_NEGRO==2",
-   "KALLPA_GRIS==4",
-   "KUSI==3",
+   "KALLPA_GRIS==3",
+   "KUSI==2",
    "WAYRA==4",
    "NAYRA==2",
    "ATAQ==2"
   ],
   "archivos": [
-   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_2027-01-02_1730_0.jpg"
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/origen_s16_2027-01-02_1730_0.jpg"
   ]
  },
  {
