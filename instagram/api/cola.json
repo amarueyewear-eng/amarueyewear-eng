@@ -1263,16 +1263,6 @@
   ]
  },
  {
-  "id": "2027-01-17_2030",
-  "cuando": "2027-01-17T20:30:00-03:00",
-  "tipo": "STORIES",
-  "pieza": "Nuevo en el feed (LS07)",
-  "condiciones": [],
-  "archivos": [
-   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-17_2030_0.jpg"
-  ]
- },
- {
   "id": "2027-01-18_1030",
   "cuando": "2027-01-18T10:30:00-03:00",
   "tipo": "STORIES",

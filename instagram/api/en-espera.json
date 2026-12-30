@@ -74,5 +74,16 @@
    "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-28_2030_0.jpg"
   ],
   "motivo": "En espera desde el 23/12: el Dúo de Verano (5 %) no está confirmado durante el cierre de ORIGEN. Volver a cola.json solo si Lucio lo confirma."
+ },
+ {
+  "id": "2027-01-17_2030",
+  "cuando": "2027-01-17T20:30:00-03:00",
+  "tipo": "STORIES",
+  "pieza": "Nuevo en el feed (LS07)",
+  "condiciones": [],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-17_2030_0.jpg"
+  ],
+  "motivo": "Anuncia el post del Dúo de Verano del 17/1 19:30, que está en espera hasta que Lucio decida el Dúo."
  }
 ]
