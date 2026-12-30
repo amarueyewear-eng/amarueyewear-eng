@@ -24,6 +24,20 @@
   "motivo": "En espera desde el 23/12: el Dúo de Verano (5 %) no está confirmado durante el cierre de ORIGEN. Volver a cola.json solo si Lucio lo confirma."
  },
  {
+  "id": "2027-01-17_1930",
+  "cuando": "2027-01-17T19:30:00-03:00",
+  "tipo": "IMAGE",
+  "pieza": "El verano es con otros (LS07, Dúo de Verano)",
+  "condiciones": [
+   "DUO_VERANO"
+  ],
+  "archivos": [
+   "https://raw.githubusercontent.com/amarueyewear-eng/amarueyewear-eng/main/instagram/mbs/2027-01-17_1930_0.jpg"
+  ],
+  "caption": "El verano es con otros.\nDúo de Verano: llevando 2 o más AMARU tenés 5 % off en el total. Hasta el 28/2.\nUno para vos, otro para compartir.\nTienda online: link en la bio.\n#VeranoAfuera #AMARU",
+  "motivo": "En espera desde el 30/12: el Dúo de Verano (5 %) no está activo en la tienda. Volver a cola.json solo si Lucio lo confirma."
+ },
+ {
   "id": "2027-01-25_1300",
   "cuando": "2027-01-25T13:00:00-03:00",
   "tipo": "STORIES",
